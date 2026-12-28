@@ -1,10 +1,11 @@
 # Notes from public space data
 
-Five short notes on stars and planets, made from public Gaia, TESS and Kepler data.
+Six short notes on stars and planets, made from public Gaia, TESS and Kepler data.
 
 | Page | In one line |
 |---|---|
 | [TIC 302670750](tic-302670750/README.md) | A candidate giant planet crossing a small red dwarf every 9.01 days, with dips to watch from December 31, 2026. Not weighed yet, and a pair of equal small stars is not ruled out |
+| [TIC 32263737](tic-32263737/README.md) | A candidate dark companion crossing a small red dwarf every 7.13 days, either a planet or a brown dwarf, with dates to test it in 2027 |
 | [TOI-6929.01](toi-6929/README.md) | A 2014 Gaia dip points to a 21.16-day period for this planet candidate, with dates to test it from January 17, 2027 |
 | [Seven likely eclipsing binaries](seven-stars/README.md) | K2 and TESS dips tied to Gaia DR4 orbits, with sharper periods and the next eclipse dates |
 | [Kepler planet hosts and close second stars](kepler/README.md) | The known shortage of close companions, counted again for Kepler, and a test showing that missed planets don't explain it |
