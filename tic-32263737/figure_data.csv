@@ -1,0 +1,101 @@
+panel,source,x_hours_or_jupiter_masses,y_percent_or_relative_fit,error
+left,TESS binned,-1.50,1.79,1.66
+left,TESS binned,-1.25,2.29,1.85
+left,TESS binned,-1.00,-0.84,1.66
+left,TESS binned,-0.75,0.35,1.85
+left,TESS binned,-0.50,-0.98,1.66
+left,TESS binned,-0.25,-8.04,1.85
+left,TESS binned,0.00,-10.03,1.66
+left,TESS binned,0.25,-6.87,1.85
+left,TESS binned,0.50,-2.27,1.66
+left,TESS binned,0.75,2.01,1.85
+left,TESS binned,1.00,-1.03,1.66
+left,TESS binned,1.25,-0.13,1.85
+left,TESS binned,1.50,-0.09,1.66
+left,"Gaia, optical 2019",0.212,-10.67,0.80
+left,"ZTF, near-red 2021",-1.396,0.81,1.32
+left,"ZTF, near-red 2021",-0.245,-11.13,1.38
+left,"ZTF, near-red 2021",1.277,0.31,1.32
+left,"ZTF, near-red 2021",-0.865,3.47,1.31
+left,"ZTF, red 2021 and 2024",-0.744,-2.26,3.63
+left,"ZTF, red 2021 and 2024",-0.154,-8.21,3.63
+left,"ZTF, red 2021 and 2024",1.207,-0.19,3.63
+left,"ZTF, red 2021 and 2024",-1.382,-2.34,3.63
+left,"ZTF, red 2021 and 2024",-0.292,-8.82,3.63
+left,"SkyMapper, green 2018",0.102,-11.64,4.00
+left,"SkyMapper, near-red 2018",0.236,-10.90,1.70
+left,"SkyMapper, infrared edge 2018",0.270,-11.30,2.50
+left,"NEOWISE, 3.4 micron 2014 and 2021",0.337,-7.96,3.14
+left,"NEOWISE, 3.4 micron 2014 and 2021",-1.102,0.46,2.94
+left,"NEOWISE, 3.4 micron 2014 and 2021",0.059,-9.13,2.84
+left,"NEOWISE, 3.4 micron 2014 and 2021",1.338,-0.28,2.74
+right,Gaia positions,1.0,0.999,
+right,Gaia positions,3.0,0.996,
+right,Gaia positions,5.0,0.988,
+right,Gaia positions,7.0,0.977,
+right,Gaia positions,9.0,0.962,
+right,Gaia positions,11.0,0.945,
+right,Gaia positions,13.0,0.925,
+right,Gaia positions,15.0,0.903,
+right,Gaia positions,17.0,0.878,
+right,Gaia positions,19.0,0.852,
+right,Gaia positions,21.0,0.824,
+right,Gaia positions,23.0,0.794,
+right,Gaia positions,25.0,0.764,
+right,Gaia positions,27.0,0.732,
+right,Gaia positions,29.0,0.701,
+right,Gaia positions,31.0,0.668,
+right,Gaia positions,33.0,0.636,
+right,Gaia positions,35.0,0.604,
+right,Gaia positions,37.0,0.572,
+right,Gaia positions,39.0,0.541,
+right,Gaia positions,41.0,0.510,
+right,Gaia positions,43.0,0.480,
+right,Gaia positions,45.0,0.450,
+right,Gaia positions,47.0,0.422,
+right,Gaia positions,49.0,0.395,
+right,Gaia positions,51.0,0.368,
+right,Gaia positions,53.0,0.343,
+right,Gaia positions,55.0,0.319,
+right,Gaia positions,57.0,0.297,
+right,Gaia positions,59.0,0.275,
+right,Gaia positions,61.0,0.255,
+right,Gaia positions,63.0,0.236,
+right,Gaia positions,65.0,0.218,
+right,Gaia positions,67.0,0.201,
+right,Gaia positions,69.0,0.185,
+right,Gaia positions,71.0,0.170,
+right,Gaia positions,73.0,0.156,
+right,Gaia positions,75.0,0.143,
+right,Gaia positions,77.0,0.131,
+right,Gaia positions,79.0,0.120,
+right,Gaia positions,81.0,0.110,
+right,Gaia positions,83.0,0.101,
+right,Gaia positions,85.0,0.092,
+right,Gaia positions,87.0,0.084,
+right,Gaia positions,89.0,0.077,
+right,Gaia positions,91.0,0.070,
+right,Gaia positions,93.0,0.064,
+right,Gaia positions,95.0,0.058,
+right,Gaia positions,97.0,0.053,
+right,Gaia positions,99.0,0.048,
+right,Gaia positions,101.0,0.044,
+right,Gaia positions,103.0,0.040,
+right,Gaia positions,105.0,0.036,
+right,Gaia positions,107.0,0.033,
+right,Gaia positions,109.0,0.030,
+right,Gaia positions,111.0,0.027,
+right,Gaia positions,113.0,0.024,
+right,Gaia positions,115.0,0.022,
+right,Gaia positions,117.0,0.020,
+right,Gaia positions,119.0,0.018,
+right,Gaia positions,121.0,0.016,
+right,Gaia positions,123.0,0.015,
+right,Gaia positions,125.0,0.013,
+right,Gaia positions,127.0,0.012,
+right,Gaia positions,129.0,0.011,
+right,Gaia positions,131.0,0.010,
+right,Gaia positions,133.0,0.009,
+right,Gaia positions,135.0,0.008,
+right,Gaia positions,137.0,0.007,
+right,Gaia positions,139.0,0.007,

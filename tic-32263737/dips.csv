@@ -1,0 +1,19 @@
+telescope,band,bjd_tdb,date,minutes_from_middle,change_percent,error_percent,note
+NEOWISE,3.4 micron,2456883.9696,2014-08-14,19,-8.0,2.9,
+NEOWISE,4.6 micron,2456883.9696,2014-08-14,19,-6.8,5.5,
+SkyMapper DR4,g,2458231.1702,2018-04-22,5,-11.6,4.0,
+SkyMapper DR4,i,2458231.1757,2018-04-22,13,-10.9,1.7,left out of the catalog average as an outlier
+SkyMapper DR4,z,2458231.1771,2018-04-22,15,-11.3,2.5,left out of the catalog average as an outlier
+Gaia DR4,G,2458744.3977,2019-09-17,12,-10.7,0.5,"7 of 9 readings left out of the star average by Gaia, 1 more filtered out beforehand"
+Gaia DR4,RP,2458744.3977,2019-09-17,12,-13.5,0.9,this band scatters by 2.1% from visit to visit
+ZTF DR24,i,2459378.7793,2021-06-13,-15,-11.1,1.4,
+NEOWISE,3.4 micron,2459421.5606,2021-07-26,3,-9.1,2.8,poor image fit (2.4 where 1 is good)
+NEOWISE,4.6 micron,2459421.5606,2021-07-26,3,-10.9,5.5,
+ZTF DR24,r,2459428.6798,2021-08-02,-10,-8.2,3.6,
+TESS,TESS,2459699.5542,2022-04-30,0,-10.5,2.1,average within 20 minutes of the middle
+TESS,TESS,2459706.6823,2022-05-07,0,-20.1,2.0,sky about 4 times brighter than usual; separate reduction; error is nominal; not in the fit
+ZTF DR24,g,2459763.6945,2022-07-03,-18,-10.0,11.4,
+ZTF DR24,r,2460440.8638,2024-05-10,-18,-8.8,3.6,
+TESS,TESS,2460775.8967,2025-04-10,0,-10.3,2.0,average within 20 minutes of the middle
+TESS,TESS,2460790.1529,2025-04-24,0,-8.4,2.0,average within 20 minutes of the middle
+TESS,TESS,2460797.2810,2025-05-01,0,-6.4,2.0,average within 20 minutes of the middle
