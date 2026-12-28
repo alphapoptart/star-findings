@@ -1,0 +1,7 @@
+injected_planets,stars_with_companion,ratio_to_expected,range_low,range_high
+All with expected signal of 7.1 or more,2560,0.97,0.95,1.00
+Companion orbit under 500 days,895,0.92,0.88,0.97
+Planet period under 50 days,302,0.98,0.93,1.04
+Planet period under 20 days,101,0.94,0.83,1.04
+Planet period under 10 days,51,0.87,0.71,1.01
+"Flux-level, planet period 20 to 50 days, search only",919,1.00,0.99,1.00

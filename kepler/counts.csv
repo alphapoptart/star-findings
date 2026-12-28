@@ -1,0 +1,10 @@
+what,hosts,found,expected,ratio,range_low,range_high
+"Main count, Gaia DR4 orbits of 50 to 2000 days",2124,12,129.9,0.09,0.05,0.16
+"Same, second orbit list (OpenOrbit)",2124,10,118.4,0.08,0.04,0.16
+"Same as main, without hosts whose candidates are all now false positives",2064,9,125.9,0.07,0.03,0.14
+Brighter and more evolved stars that the main count leaves out,94,4,7.6,0.52,0.14,1.34
+"Main count, hiding effects modeled",2124,12,94.1,0.13,0.07,0.22
+"Main count, every companion a twin of its host",2124,12,46.7,0.26,0.13,0.45
+Kepler with the definition of Semedo 2026,2388,28,136.0,0.21,0.14,0.3
+"Same, without hosts whose Gaia period matches the transit period",2382,24,135.4,0.18,0.11,0.26
+K2,712,17,42.5,0.4,0.23,0.64

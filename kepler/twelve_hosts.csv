@@ -1,0 +1,13 @@
+kic,koi,transit_period_d,nasa_status_dec_2026,also_in_openorbit_unflagged,what_is_known
+2284957,K08085.01,419.2615,CANDIDATE,yes,Listed orbit would be unstable beside the companion (Hernandez 2026)
+2984990,K07641.01,3.79437,CANDIDATE,yes,"Still a candidate, but a weak signal (under 10 on the NASA list)"
+3129238,K07645.01,2.00871,CANDIDATE,yes,Still a candidate
+4049901,K02295.01,16.29085,CANDIDATE,no,Still a candidate
+5108214,K01924.01,2.11913,FALSE POSITIVE,yes,False positive on the NASA list
+6750902,K03980.01,0.46933,FALSE POSITIVE,yes,False positive on the NASA list
+7174617,K06156.01,1.60836,FALSE POSITIVE,yes,False positive on the NASA list
+8362974,K07023.01,2.71772,CANDIDATE,yes,"Still a candidate, but a weak signal (under 10 on the NASA list)"
+8741470,K04251.01,6.23968,CANDIDATE,yes,"Still a candidate, but a weak signal (under 10 on the NASA list)"
+9140402,K00928.01,2.49417,CANDIDATE,yes,"Published triple star, not a planet: two small stars eclipse every 4.988 d and circle a third star every 116 d (Steffen et al. 2011)"
+9469494,K07938.01,275.5603,CANDIDATE,no,Listed orbit would be unstable beside the companion (Hernandez 2026)
+10318874,K00104.01,2.50806,CONFIRMED,yes,"Confirmed planet Kepler-94 b. The companion is the giant planet Kepler-94 c, not a star (Marcy et al. 2014; Masuda 2026)"
