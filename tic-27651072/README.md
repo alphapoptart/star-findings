@@ -2,6 +2,8 @@
 
 Every 3.9953 days an orange dwarf star 502 parsecs away fades by about 2.6% for two and a half hours. TESS caught 29 of these dips between 2021 and 2026, and ZTF shows them from the ground. Their shape fits a dark body about as wide as Jupiter. Nobody has weighed it. A brown dwarf or one of the smallest stars can be just as wide, and that is the main rival to a planet.
 
+Erwan Tous reported this candidate before this page did, on December 27, 2026 (see "Earlier reports" below).
+
 **Still missing:** a mass, a spectrum good enough to measure the star's metals and spin, and a sharp image.
 
 | | |
@@ -46,7 +48,7 @@ The 2021 TESS data and the 2023 TESS data each give the 3.995-day period alone. 
 
 **Would it be unusual?** Not by its size or orbit. NASA's planet table (December 28, 2026) lists 748 transiting giants with periods under 12 days, 61 of them around stars of 4,300 to 5,000 K. Low metals would be the odd part, if a spectrum confirms them.
 
-**Earlier reports.** No public report was found on December 28, 2026, in ExoFOP, NASA's lists of TESS candidates and planets, the TESS eclipsing binary catalog, the variable star index (VSX, October 2026 copy), Gaia DR4's eclipse, transit and orbit tables, Zenodo's titles and descriptions, arXiv or GitHub. **SIMBAD and VizieR, two large star databases, were offline on December 28, 2026, so this star has not been checked there.** Also not searched: other ground surveys such as WASP and ATLAS, and the T16 team's table of about 10,000 TESS candidates (Roth and colleagues, arXiv:2604.18579), which uses TESS's first year, before TESS first saw this star.
+**Earlier reports.** Erwan Tous reported this candidate before this page did, on December 27, 2026, in "Twenty-two transiting giant-planet candidates in TESS full-frame images" ([Zenodo 25680695](https://doi.org/10.5281/zenodo.25680695)), with a period of 3.995295 days and a width of 1.02 Jupiters. This page was made without knowing of that report. The numbers agree, but both rest on much of the same TESS data, so one is not an independent check of the other. The star's number appears in that record's data table, not in its title or description, so the search for this page on December 28, 2026 missed it. That search found no other report in ExoFOP, NASA's lists of TESS candidates and planets, the TESS eclipsing binary catalog, the variable star index (VSX, October 2026 copy), Gaia DR4's eclipse, transit and orbit tables, Zenodo's titles and descriptions, arXiv or GitHub. There may be other reports. **SIMBAD and VizieR, two large star databases, were offline on December 28, 2026, so this star has not been checked there.** Also not searched: other ground surveys such as WASP and ATLAS, and the T16 team's table of about 10,000 TESS candidates (Roth and colleagues, arXiv:2604.18579), which uses TESS's first year, before TESS first saw this star.
 
 The paper database (SciX, full text) and Fabian Juenemann's list of stars that change suddenly in Gaia DR4 (Zenodo 25637048, version 2.1.0) were searched on December 28, 2026, and neither has a report of this star.
 
