@@ -1,0 +1,27 @@
+number,middle_bjd_tdb,middle_utc_at_earth,allow_minutes,whole_dip_dark_and_above_30_degrees,middle_only_dark_and_above_30_degrees
+672,2461463.0137,2027-02-26 12:21,3,,Texas; Arizona; California
+673,2461465.9293,2027-03-01 10:20,3,,Florida
+675,2461471.7603,2027-03-07 06:16,3,,Canary Islands
+683,2461495.0844,2027-03-30 14:00,3,Hawaii,
+684,2461497.9999,2027-04-02 11:58,3,,Arizona; California; Hawaii
+685,2461500.9154,2027-04-05 09:56,3,Texas; Arizona,Florida; California
+686,2461503.8309,2027-04-08 07:54,3,Florida,
+687,2461506.7465,2027-04-11 05:52,3,,Canary Islands
+688,2461509.6620,2027-04-14 03:50,3,Canary Islands,
+689,2461512.5775,2027-04-17 01:48,3,,Canary Islands
+695,2461530.0706,2027-05-04 13:36,3,Hawaii,
+696,2461532.9861,2027-05-07 11:34,3,Hawaii,Arizona; California
+697,2461535.9016,2027-05-10 09:33,3,Texas; Arizona; California,Florida; Hawaii
+698,2461538.8171,2027-05-13 07:31,3,Florida; Texas; Arizona,California
+699,2461541.7326,2027-05-16 05:29,3,Florida,
+700,2461544.6482,2027-05-19 03:27,3,Canary Islands,
+701,2461547.5637,2027-05-22 01:25,3,Canary Islands,
+702,2461550.4792,2027-05-24 23:23,3,,Canary Islands
+707,2461565.0568,2027-06-08 13:14,3,Hawaii,
+708,2461567.9723,2027-06-11 11:12,3,Hawaii,Arizona; California
+709,2461570.8878,2027-06-14 09:11,3,Texas; Arizona; California; Hawaii,Florida
+710,2461573.8033,2027-06-17 07:09,3,Florida; Texas; Arizona; California,Hawaii
+711,2461576.7188,2027-06-20 05:07,3,Florida; Texas; Arizona; California,Canary Islands
+712,2461579.6343,2027-06-23 03:05,3,Florida; Canary Islands,Texas
+713,2461582.5499,2027-06-26 01:04,3,Canary Islands,
+714,2461585.4654,2027-06-28 23:02,3,Canary Islands,
