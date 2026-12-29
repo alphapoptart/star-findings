@@ -90,7 +90,7 @@ No public report was found on December 28, 2026, in ExoFOP, NASA's list of TESS 
 
 The paper database (SciX, full text) and Fabian Juenemann's list of stars that change suddenly in Gaia DR4 (Zenodo 25637048, version 2.1.0) were searched on December 28, 2026, and neither has a report of this star.
 
-Not searched: SIMBAD, VizieR, LAMOST and ATLAS.
+**SIMBAD and VizieR, two large star databases, were offline on December 28, 2026, so this star has not been checked there.** Also not searched: LAMOST and ATLAS.
 
 **Others doing this work.** Panahi and colleagues (arXiv:2205.10197) and Binnenfeld and colleagues (arXiv:2612.03385) look for transiting planets in Gaia's brightness readings. The MANGOS team (arXiv:2510.11528) finds giant planets around low-mass stars.
 
