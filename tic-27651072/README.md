@@ -12,7 +12,7 @@ Erwan Tous reported this candidate before this page did, on December 27, 2026 (s
 | Period | 3.995294 ± 0.000004 days |
 | Middle of a dip | BJD (TDB) 2459594.1082 ± 0.0006 |
 | Whole dip | about 2.55 hours |
-| Width of the body | 1.00 Jupiters (95% range 0.94 to 1.07), if no other star's light is mixed in |
+| Width of the body | 1.00 Jupiters (95% range 0.94 to 1.07), if no other star's light is mixed in. This goes with a star slightly wider than 0.65 Suns (see below) |
 
 ![Brightness around the dip in TESS, ZTF, Pan-STARRS, Gaia and NEOWISE](figure.png)
 
@@ -44,7 +44,7 @@ The 2021 TESS data and the 2023 TESS data each give the 3.995-day period alone. 
 - **Gaia's one low visit is weak evidence.** In that visit its blue reading is 4% low and its red reading 8% high.
 - **Alternate dips** look equally deep, but not to better than about 0.4%. Eight related ways of measuring them in TESS put the difference between -0.2 and +0.45%. The largest looked like 2.9 sigma, and drops to 2.4 when the error is taken from dip-free light, and the red dwarf shows the opposite change, a sign of mixed light. ZTF sees no clear difference.
 - **ZTF mostly sees the first half of the dip**, because the period is close to four days. One red image, on August 30, 2024, should be low and isn't. The star was 17 degrees up near dawn, where its readings scatter about twice as much as usual, and the two images just before it are flagged as bad. Other stars look normal in it, so it stays unexplained. Three images one orbit later, at the same point of the dip, are low.
-- **The body's width rests on the star's width,** which comes from its brightness, color and distance, not from a spectrum. Different estimates of the star run from 0.59 to 0.69 Suns, which would make the body 0.87 to 1.02 Jupiters wide.
+- **The body's width rests on the star's width,** which comes from its brightness, color and distance, not from a spectrum. The fit let the star's width vary within its error. The dip lasts a little long for a star of 0.65 Suns, so the fit prefers one near 0.67, and the 1.00 Jupiters above goes with that. With the star held at 0.65 Suns, the body is 0.97 Jupiters wide (95% range 0.94 to 1.00). Different estimates of the star run from 0.59 to 0.69 Suns, which would make the body 0.87 to 1.02 Jupiters wide.
 
 **Would it be unusual?** Not by its size or orbit. NASA's planet table (December 28, 2026) lists 748 transiting giants with periods under 12 days, 61 of them around stars of 4,300 to 5,000 K. Low metals would be the odd part, if a spectrum confirms them.
 
