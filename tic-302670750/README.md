@@ -1,4 +1,4 @@
-# TIC 302670750: a candidate giant planet crossing a red dwarf of 0.23 Suns every 9.01 days
+# TIC 302670750: a candidate planet crossing a red dwarf of 0.23 Suns every 9.01 days
 
 Every 9.0121 days a small red dwarf 162 parsecs away fades by about 7% for about two hours. The dips appear in the data of four telescopes. Their shape fits a dark body about 0.62 Jupiters (7 Earths) wide, between Neptune and Saturn in size. It has not been weighed, and a pair of equal small stars is not ruled out.
 
@@ -18,16 +18,18 @@ Every 9.0121 days a small red dwarf 162 parsecs away fades by about 7% for about
 
 | Telescope | Change in brightness, within 36 minutes of the middle |
 |---|---|
-| TESS, 2020, 2022 and 2024 | -7.1 ± 0.5%, seven dips, each one low |
+| TESS, 2020, 2022 and 2024 | -7.1% on average, seven dips, each one low, from -5.1 to -11.5% (see below) |
 | ZTF, 2018 to 2023 | green -9 ± 4% (7 images), red -7.1 ± 1.0% (14), near-infrared -5.1 ± 0.8% (5) |
 | Gaia DR4, one visit, May 2017 | G -7.7 ± 0.6%, red band -6.9 ± 1.1% |
 | NEOWISE, three images, 2016 to 2024 | 3.4 microns -7.9 ± 2.4%, 4.6 microns -9 ± 5% |
+
+The seven TESS dips differ from each other more than their errors of 1.3% each allow (chi-square 17.6 for 6 degrees of freedom, about a 0.7% chance). So the error of the TESS average is about 0.8%, not the 0.5% those errors alone give.
 
 TESS alone and ZTF alone each pick the 9.012-day period. No second dip appears half an orbit later (TESS +1.0 ± 0.5%). In TESS the missing light sits on this star to within 0.2 pixel. Shallower dips in a first reduction of the 2020 TESS data were a processing effect, and fitting the star's own light removed it.
 
 **Planet or stars?** Each number is how much chi-square rises when that explanation replaces the planet, at its best fit. Higher is worse. (Chi-square here is minus twice the log likelihood.)
 
-- **Main rival: two equal small stars** circling every 18.02 days and clipping each other twice per orbit. That gives the same dip every 9.01 days. Worse by 19 on a round orbit, 10 on a stretched one and 9 with a third star's light added. So the shape favors the planet by about 3 sigma, which is not proof.
+- **Main rival: two equal small stars** circling every 18.02 days and clipping each other twice per orbit. That gives the same dip every 9.01 days. Worse by 19 on a round orbit, 10 on a stretched one and 9 with a third star's light added. So the shape favors the planet by about 3 sigma, or less given the spread in the TESS dips above, which is not proof.
 - **A wide body clipping the star's edge**, such as a brown dwarf 0.9 Jupiters wide. Worse by 28, or 14 on a stretched orbit.
 - **A wider star would mean a wider body.** With the star's width left free, the body is 0.60 to 0.82 Jupiters wide (68% range), with about one chance in ten of more than 0.9.
 
