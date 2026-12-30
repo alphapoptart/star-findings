@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "tic-462870995",
+    "name": "TIC 462870995",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "Can a brown dwarf explain the 2.92-day dips?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "tic-462870995-0",
+        "type": "Dataset",
+        "title": "star-findings · TIC 462870995 · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/README.md"
+      },
+      {
+        "id": "tic-462870995-1",
+        "type": "Dataset",
+        "title": "dips.csv · 64 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/dips.csv"
+      },
+      {
+        "id": "tic-462870995-2",
+        "type": "Dataset",
+        "title": "figure_data.csv · 59 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/figure_data.csv"
+      },
+      {
+        "id": "tic-462870995-3",
+        "type": "Dataset",
+        "title": "next_dips.csv · 26 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/next_dips.csv"
+      },
+      {
+        "id": "tic-462870995-4",
+        "type": "Dataset",
+        "title": "swing_test.csv · 58 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/swing_test.csv"
+      },
+      {
+        "id": "tic-462870995-5",
+        "type": "Dataset",
+        "title": "visit_speeds.csv · 19 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/visit_speeds.csv"
+      },
+      {
+        "id": "tic-462870995-6",
+        "type": "Dataset",
+        "title": "visit_test.csv · 18 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/visit_test.csv"
+      },
+      {
+        "id": "tic-462870995-7",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "tic-462870995-8",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "tic-462870995-9",
+        "type": "Dataset",
+        "title": "ZTF · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html"
+      },
+      {
+        "id": "tic-462870995-10",
+        "type": "Dataset",
+        "title": "NEOWISE · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/Missions/wise.html"
+      },
+      {
+        "id": "tic-462870995-11",
+        "type": "Observation",
+        "title": "Gaia 4522346167489602176 · 32 TESS dips, −3.10 ± 0.05%. Period 2.9155151 ± 0.0000009 d, epoch 2459503.7876 ± 0.0003 BJD TDB.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/README.md",
+        "source": "tic-462870995-0"
+      },
+      {
+        "id": "tic-462870995-12",
+        "type": "Observation",
+        "title": "32 retained TESS rows in dips.csv.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "tic-462870995-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "tic-462870995-13",
+        "type": "Test",
+        "title": "Velocity broadening and visit controls",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/README.md",
+        "method": "Compare the 35-dwarf template with the 58 known swings, 19 visit speeds and 18 visit checks. Follow the selection cuts in the source note.",
+        "output": "Best swing ≈4 km/s, consistent with zero. Model-dependent 95% upper limits span 9.6–10.6 km/s. No dynamical mass."
+      },
+      {
+        "id": "tic-462870995-14",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "32 retained TESS rows in dips.csv."
+      },
+      {
+        "id": "tic-462870995-15",
+        "type": "Hypothesis",
+        "title": "A giant planet in a triple system is plausible. Mass is unmeasured.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-462870995-16",
+        "type": "Hypothesis",
+        "title": "Brown dwarf or unresolved eclipsing pair.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-462870995-17",
+        "type": "Finding",
+        "title": "A giant planet in a triple system is plausible. Mass is unmeasured.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-462870995/README.md",
+        "against": "Brown dwarf or unresolved eclipsing pair."
+      },
+      {
+        "id": "tic-462870995-18",
+        "type": "Next step",
+        "title": "Obtain resolved spectroscopy and a complete transit.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "tic-27651072",
+    "name": "TIC 27651072",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "Which star produces the four-day signal?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "tic-27651072-0",
+        "type": "Dataset",
+        "title": "star-findings · TIC 27651072 · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/README.md"
+      },
+      {
+        "id": "tic-27651072-1",
+        "type": "Dataset",
+        "title": "dips.csv · 60 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/dips.csv"
+      },
+      {
+        "id": "tic-27651072-2",
+        "type": "Dataset",
+        "title": "figure_data.csv · 89 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/figure_data.csv"
+      },
+      {
+        "id": "tic-27651072-3",
+        "type": "Dataset",
+        "title": "next_dips.csv · 26 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/next_dips.csv"
+      },
+      {
+        "id": "tic-27651072-4",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "tic-27651072-5",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "tic-27651072-6",
+        "type": "Dataset",
+        "title": "ZTF · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html"
+      },
+      {
+        "id": "tic-27651072-7",
+        "type": "Dataset",
+        "title": "NEOWISE · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/Missions/wise.html"
+      },
+      {
+        "id": "tic-27651072-8",
+        "type": "Dataset",
+        "title": "PanSTARRS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://catalogs.mast.stsci.edu/panstarrs/"
+      },
+      {
+        "id": "tic-27651072-9",
+        "type": "Observation",
+        "title": "Gaia 653787622676756608 · 29 TESS dips, −2.6 ± 0.1%. Period 3.995294 ± 0.000004 d, epoch 2459594.1082 ± 0.0006 BJD TDB.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/README.md",
+        "source": "tic-27651072-0"
+      },
+      {
+        "id": "tic-27651072-10",
+        "type": "Observation",
+        "title": "29 retained TESS rows in dips.csv.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "tic-27651072-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "tic-27651072-11",
+        "type": "Test",
+        "title": "Independent periods, centroid and secondary eclipse",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/README.md",
+        "method": "Search TESS 2021 and 2023 separately. Scan ZTF from 3.7 to 4.3 d, hold out January 2026 and inspect phase 0.5.",
+        "output": "Both TESS years and ZTF recover the period. Two later dips agree. Half-phase signal +0.09 ± 0.09%. Offset 0.4 ± 1.0 arcsec."
+      },
+      {
+        "id": "tic-27651072-12",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "29 retained TESS rows in dips.csv."
+      },
+      {
+        "id": "tic-27651072-13",
+        "type": "Hypothesis",
+        "title": "A giant planet is possible. Erwan Tous reported the candidate first.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-27651072-14",
+        "type": "Hypothesis",
+        "title": "A brown dwarf or very low mass star could produce this depth.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-27651072-15",
+        "type": "Finding",
+        "title": "A giant planet is possible. Erwan Tous reported the candidate first.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-27651072/README.md",
+        "against": "A brown dwarf or very low mass star could produce this depth."
+      },
+      {
+        "id": "tic-27651072-16",
+        "type": "Next step",
+        "title": "Resolve the neighbor and measure the stellar velocity.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "tic-302670750",
+    "name": "TIC 302670750",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "Can the depth scatter and a stellar blend explain the 9-day dips?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "tic-302670750-0",
+        "type": "Dataset",
+        "title": "star-findings · TIC 302670750 · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/README.md"
+      },
+      {
+        "id": "tic-302670750-1",
+        "type": "Dataset",
+        "title": "dips.csv · 42 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/dips.csv"
+      },
+      {
+        "id": "tic-302670750-2",
+        "type": "Dataset",
+        "title": "figure_data.csv · 47 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/figure_data.csv"
+      },
+      {
+        "id": "tic-302670750-3",
+        "type": "Dataset",
+        "title": "next_dips.csv · 17 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/next_dips.csv"
+      },
+      {
+        "id": "tic-302670750-4",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "tic-302670750-5",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "tic-302670750-6",
+        "type": "Dataset",
+        "title": "ZTF · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html"
+      },
+      {
+        "id": "tic-302670750-7",
+        "type": "Dataset",
+        "title": "NEOWISE · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/Missions/wise.html"
+      },
+      {
+        "id": "tic-302670750-8",
+        "type": "Observation",
+        "title": "Gaia 857180811202558336 · Seven TESS dips, −5.1% to −11.5%, mean −7.1%. Period 9.01211 ± 0.00002 d, epoch 2459261.0053 ± 0.0015 BJD TDB.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/README.md",
+        "source": "tic-302670750-0"
+      },
+      {
+        "id": "tic-302670750-9",
+        "type": "Observation",
+        "title": "7 retained TESS rows in dips.csv.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "tic-302670750-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "tic-302670750-10",
+        "type": "Test",
+        "title": "Depth scatter and independent period recovery",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/README.md",
+        "method": "Compare seven TESS depths against a constant with 1.3 percentage point errors. Search ZTF independently and inspect half phase.",
+        "output": "χ² 17.6 for 6 degrees of freedom. Both surveys favor 9.012 d. Centroid agrees within 0.2 pixel. Scatter exceeds nominal errors."
+      },
+      {
+        "id": "tic-302670750-11",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "7 retained TESS rows in dips.csv."
+      },
+      {
+        "id": "tic-302670750-12",
+        "type": "Hypothesis",
+        "title": "A body roughly 0.62 Jupiter radii across under the single-host fit.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-302670750-13",
+        "type": "Hypothesis",
+        "title": "A pair of similar stars remains possible.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-302670750-14",
+        "type": "Finding",
+        "title": "A body roughly 0.62 Jupiter radii across under the single-host fit.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-302670750/README.md",
+        "against": "A pair of similar stars remains possible."
+      },
+      {
+        "id": "tic-302670750-15",
+        "type": "Next step",
+        "title": "Observe a complete event and test the double-period alternative.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "tic-32263737",
+    "name": "TIC 32263737",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "What crosses this red dwarf every 7.13 days?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "tic-32263737-0",
+        "type": "Dataset",
+        "title": "star-findings · TIC 32263737 · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/README.md"
+      },
+      {
+        "id": "tic-32263737-1",
+        "type": "Dataset",
+        "title": "dips.csv · 18 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/dips.csv"
+      },
+      {
+        "id": "tic-32263737-2",
+        "type": "Dataset",
+        "title": "figure_data.csv · 100 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/figure_data.csv"
+      },
+      {
+        "id": "tic-32263737-3",
+        "type": "Dataset",
+        "title": "next_dips.csv · 27 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/next_dips.csv"
+      },
+      {
+        "id": "tic-32263737-4",
+        "type": "Dataset",
+        "title": "wobble.csv · 12 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/wobble.csv"
+      },
+      {
+        "id": "tic-32263737-5",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "tic-32263737-6",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "tic-32263737-7",
+        "type": "Dataset",
+        "title": "ZTF · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html"
+      },
+      {
+        "id": "tic-32263737-8",
+        "type": "Dataset",
+        "title": "NEOWISE · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://irsa.ipac.caltech.edu/Missions/wise.html"
+      },
+      {
+        "id": "tic-32263737-9",
+        "type": "Dataset",
+        "title": "SkyMapper · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://skymapper.anu.edu.au/"
+      },
+      {
+        "id": "tic-32263737-10",
+        "type": "Observation",
+        "title": "Gaia 6318053194867128448 · Four retained TESS dips, −8.8 ± 1.0%. Period 7.128096 ± 0.000009 d, epoch 2459735.1947 ± 0.0012 BJD TDB.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/README.md",
+        "source": "tic-32263737-0"
+      },
+      {
+        "id": "tic-32263737-11",
+        "type": "Observation",
+        "title": "4 retained TESS rows in dips.csv. Five total, one explicitly excluded.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "tic-32263737-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "tic-32263737-12",
+        "type": "Test",
+        "title": "Inspect exclusions and astrometric fits",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/README.md",
+        "method": "Exclude the high-sky 2022-05-07 reading from the fit. Compare the multiband depths and wobble grid against zero.",
+        "output": "Five TESS rows include one exclusion. No clear 7.1 d wobble. Seven of nine Gaia readings from one visit were excluded from the catalogue mean."
+      },
+      {
+        "id": "tic-32263737-13",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "4 retained TESS rows in dips.csv. Five total, one explicitly excluded."
+      },
+      {
+        "id": "tic-32263737-14",
+        "type": "Hypothesis",
+        "title": "A transiting planet may fit. The search relaxed its two-visit criterion.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-32263737-15",
+        "type": "Hypothesis",
+        "title": "A brown dwarf or unresolved stellar pair remains possible.",
+        "status": "Open"
+      },
+      {
+        "id": "tic-32263737-16",
+        "type": "Finding",
+        "title": "A transiting planet may fit. The search relaxed its two-visit criterion.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/tic-32263737/README.md",
+        "against": "A brown dwarf or unresolved stellar pair remains possible."
+      },
+      {
+        "id": "tic-32263737-17",
+        "type": "Next step",
+        "title": "Repeat with resolved photometry and velocities accurate to 1–2 km/s.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "toi-6929",
+    "name": "TOI-6929.01",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "Which of 36 aliases fits TIC 49524528?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "toi-6929-0",
+        "type": "Dataset",
+        "title": "star-findings · TOI-6929.01 · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-6929/README.md"
+      },
+      {
+        "id": "toi-6929-1",
+        "type": "Dataset",
+        "title": "predicted_transits.csv · 5 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-6929/predicted_transits.csv"
+      },
+      {
+        "id": "toi-6929-2",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "toi-6929-3",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "toi-6929-4",
+        "type": "Dataset",
+        "title": "NASA · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "id": "toi-6929-5",
+        "type": "Observation",
+        "title": "The 2014-08-03 Gaia visit at BJD TDB 2456873.215 was 1.9% low.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-6929/README.md",
+        "source": "toi-6929-0"
+      },
+      {
+        "id": "toi-6929-6",
+        "type": "Observation",
+        "title": "Five predictions in predicted_transits.csv. No detections inferred.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "toi-6929-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "toi-6929-7",
+        "type": "Test",
+        "title": "Gaia timing against 36 aliases",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-6929/README.md",
+        "method": "Divide the TESS interval by integers 1–36 and compare predicted windows to the Gaia epoch.",
+        "output": "Only the 21.164 d alias aligned. This relies on one visit among about 8,200 screened targets."
+      },
+      {
+        "id": "toi-6929-8",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "Five predictions in predicted_transits.csv. No detections inferred."
+      },
+      {
+        "id": "toi-6929-9",
+        "type": "Hypothesis",
+        "title": "21.16405(4) d with epoch 2461444.662(3) BJD TDB is a candidate ephemeris.",
+        "status": "Open"
+      },
+      {
+        "id": "toi-6929-10",
+        "type": "Hypothesis",
+        "title": "A stray low visit or a different alias. Estimated search-wide chance coincidence ≈1 in 10.",
+        "status": "Open"
+      },
+      {
+        "id": "toi-6929-11",
+        "type": "Finding",
+        "title": "21.16405(4) d with epoch 2461444.662(3) BJD TDB is a candidate ephemeris.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-6929/README.md",
+        "against": "A stray low visit or a different alias. Estimated search-wide chance coincidence ≈1 in 10."
+      },
+      {
+        "id": "toi-6929-12",
+        "type": "Next step",
+        "title": "Cover 2027-01-17 23:52 UTC with a 3.5 h window plus timing margin. A complete flat run sensitive to 2% would challenge the model.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "seven-stars",
+    "name": "Seven eclipsing systems",
+    "domain": "Stellar binaries",
+    "art": 2,
+    "question": "Do the photometric dips follow the proposed Gaia orbits?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "seven-stars-0",
+        "type": "Dataset",
+        "title": "star-findings · Seven eclipsing systems · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/README.md"
+      },
+      {
+        "id": "seven-stars-1",
+        "type": "Dataset",
+        "title": "eclipse_times.csv · 20 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/eclipse_times.csv"
+      },
+      {
+        "id": "seven-stars-2",
+        "type": "Dataset",
+        "title": "seven_periods.csv · 7 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-3",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "seven-stars-4",
+        "type": "Dataset",
+        "title": "K2 · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/k2/"
+      },
+      {
+        "id": "seven-stars-5",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "seven-stars-6",
+        "type": "Observation",
+        "title": "Seven period solutions and 20 eclipse timings are tabulated. Six targets combine K2 and TESS. TIC 446044800 uses TESS alone.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/README.md",
+        "source": "seven-stars-0"
+      },
+      {
+        "id": "seven-stars-7",
+        "type": "Observation",
+        "title": "Seven unique TIC identifiers and 20 eclipse timing rows.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "seven-stars-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "seven-stars-8",
+        "type": "Test",
+        "title": "Integer cycle counts across missions",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/README.md",
+        "method": "Cross-check the time intervals in eclipse_times.csv against seven_periods.csv and Gaia orbital phases. Separate primary and secondary events.",
+        "output": "Reported period precision improved by factors of 60–900. TIC 178942976 favors 121.7092 d over 28.95 d."
+      },
+      {
+        "id": "seven-stars-9",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "Seven unique TIC identifiers and 20 eclipse timing rows."
+      },
+      {
+        "id": "seven-stars-10",
+        "type": "Hypothesis",
+        "title": "Seven likely eclipsing binaries with refined periods.",
+        "status": "Open"
+      },
+      {
+        "id": "seven-stars-11",
+        "type": "Hypothesis",
+        "title": "Wrong cycle counts or an unrelated blended eclipse.",
+        "status": "Open"
+      },
+      {
+        "id": "seven-stars-12",
+        "type": "Finding",
+        "title": "Seven likely eclipsing binaries with refined periods.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/README.md",
+        "against": "Wrong cycle counts or an unrelated blended eclipse."
+      },
+      {
+        "id": "seven-stars-13",
+        "type": "Next step",
+        "title": "Observe the next primary events and check predicted radial velocities.",
+        "status": "Open"
+      },
+      {
+        "id": "seven-stars-14",
+        "type": "Observation",
+        "title": "TIC 14678155 · 55.71651 ± 8e-05 d · epoch 2457182.923 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 662489157698114688 · eccentricity 0.38 · velocity half-swing 27.7 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-15",
+        "type": "Observation",
+        "title": "TIC 108274842 · 81.05796 ± 7e-05 d · epoch 2457321.468 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 6763312699269652608 · eccentricity 0.31 · velocity half-swing 14.2 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-16",
+        "type": "Observation",
+        "title": "TIC 156599401 · 49.2821 ± 0.00011 d · epoch 2457647.7612 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 3676244104159577984 · eccentricity 0.45 · velocity half-swing 27.8 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-17",
+        "type": "Observation",
+        "title": "TIC 178942976 · 121.7092 ± 0.00015 d · epoch 2457245.031 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 3623161332038297216 · eccentricity 0.18 · velocity half-swing 21.4 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-18",
+        "type": "Observation",
+        "title": "TIC 279009745 · 40.50008 ± 4e-05 d · epoch 2457747.3529 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 2638635565142772864 · eccentricity 0.55 · velocity half-swing 40.1 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-19",
+        "type": "Observation",
+        "title": "TIC 365006877 · 53.23944 ± 0.00018 d · epoch 2457951.2445 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 3864723757486573696 · eccentricity 0.35 · velocity half-swing 36.1 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      },
+      {
+        "id": "seven-stars-20",
+        "type": "Observation",
+        "title": "TIC 446044800 · 82.0409 ± 0.0009 d · epoch 2458836.13 BJD TDB",
+        "status": "Unverified",
+        "notes": "Gaia 161029323340582528 · eccentricity 0.53 · velocity half-swing 16.5 km/s. Published here as a candidate fit.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/seven-stars/seven_periods.csv"
+      }
+    ]
+  },
+  {
+    "id": "kepler",
+    "name": "Kepler companions",
+    "domain": "Population study",
+    "art": 1,
+    "question": "Can detection incompleteness account for the close-companion deficit?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "kepler-0",
+        "type": "Dataset",
+        "title": "star-findings · Kepler companions · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/README.md"
+      },
+      {
+        "id": "kepler-1",
+        "type": "Dataset",
+        "title": "counts.csv · 9 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/counts.csv"
+      },
+      {
+        "id": "kepler-2",
+        "type": "Dataset",
+        "title": "recovery.csv · 6 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/recovery.csv"
+      },
+      {
+        "id": "kepler-3",
+        "type": "Dataset",
+        "title": "twelve_hosts.csv · 12 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/twelve_hosts.csv"
+      },
+      {
+        "id": "kepler-4",
+        "type": "Dataset",
+        "title": "Kepler · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/kepler/"
+      },
+      {
+        "id": "kepler-5",
+        "type": "Dataset",
+        "title": "K2 · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/k2/"
+      },
+      {
+        "id": "kepler-6",
+        "type": "Dataset",
+        "title": "Gaia · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://gea.esac.esa.int/tap-server/tap"
+      },
+      {
+        "id": "kepler-7",
+        "type": "Dataset",
+        "title": "NASA · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "id": "kepler-8",
+        "type": "Observation",
+        "title": "12 observed against 129.9 expected among 2,124 Kepler hosts for 50–2,000 d orbits. OpenOrbit gives 10 vs 118.4.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/README.md",
+        "source": "kepler-0"
+      },
+      {
+        "id": "kepler-9",
+        "type": "Observation",
+        "title": "12 host rows. 12 / 129.9 rounds to 0.09.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "kepler-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "kepler-10",
+        "type": "Test",
+        "title": "Matched counts and injection recovery",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/README.md",
+        "method": "Compare counts.csv with the recovery.csv groups. Exclude hosts with only false positives, model dilution and check the all-twins case.",
+        "output": "9 vs 125.9 after exclusion. Modeled expectations 94.1 and 46.7. Recovery ratio 0.97 for 2,560 stars, 0.87 for just 51 short-period cases."
+      },
+      {
+        "id": "kepler-11",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "12 host rows. 12 / 129.9 rounds to 0.09."
+      },
+      {
+        "id": "kepler-12",
+        "type": "Hypothesis",
+        "title": "The measured recovery loss appears too small to explain the deficit. The deficit itself was previously reported.",
+        "status": "Open"
+      },
+      {
+        "id": "kepler-13",
+        "type": "Hypothesis",
+        "title": "Selection effects, dilution or false positives affect the comparison.",
+        "status": "Open"
+      },
+      {
+        "id": "kepler-14",
+        "type": "Finding",
+        "title": "The measured recovery loss appears too small to explain the deficit. The deficit itself was previously reported.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/kepler/README.md",
+        "against": "Selection effects, dilution or false positives affect the comparison."
+      },
+      {
+        "id": "kepler-15",
+        "type": "Next step",
+        "title": "Reproduce matching from original catalogs and increase the short-period sample.",
+        "status": "Open"
+      }
+    ]
+  },
+  {
+    "id": "toi-475",
+    "name": "TOI-475 b",
+    "domain": "Exoplanets",
+    "art": 5,
+    "question": "How early do the measured transits arrive?",
+    "status": "Open",
+    "rows": [
+      {
+        "id": "toi-475-0",
+        "type": "Dataset",
+        "title": "star-findings · TOI-475 b · source note",
+        "status": "Fully public",
+        "notes": "Public GitHub snapshot 61acff4. Includes limitations, prior work and credits. AI-assisted, not peer reviewed.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/README.md"
+      },
+      {
+        "id": "toi-475-1",
+        "type": "Dataset",
+        "title": "forecast_2027.csv · 11 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Forecast only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/forecast_2027.csv"
+      },
+      {
+        "id": "toi-475-2",
+        "type": "Dataset",
+        "title": "transit_times.csv · 26 rows",
+        "status": "Fully public",
+        "notes": "Public CSV read at 61acff4. Derived research table. Not raw telescope data.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/transit_times.csv"
+      },
+      {
+        "id": "toi-475-3",
+        "type": "Dataset",
+        "title": "TESS · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://archive.stsci.edu/missions-and-data/tess/"
+      },
+      {
+        "id": "toi-475-4",
+        "type": "Dataset",
+        "title": "NASA · survey access",
+        "status": "Unchecked",
+        "notes": "Archive entry point. Exact input selection has not been reconstructed.",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/"
+      },
+      {
+        "id": "toi-475-5",
+        "type": "Observation",
+        "title": "TIC 100608026 · 26 transit times, including 12 from November 2025 through October 2026. Epoch 351 arrived 35.90 h early.",
+        "status": "Unverified",
+        "notes": "Values reported in the research note. Original reductions were not rerun.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/README.md",
+        "source": "toi-475-0"
+      },
+      {
+        "id": "toi-475-6",
+        "type": "Observation",
+        "title": "26 timing residuals agree within 0.01 h. Means for sectors 87, 98 and 107–109 are −32.148, −34.223 and −35.677 h.",
+        "status": "Verified",
+        "notes": "Checked 29 Dec 2026. Verification covers table contents only.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "source": "toi-475-0",
+        "reason": "Read the linked CSVs at commit 61acff4 and ran the table checks successfully."
+      },
+      {
+        "id": "toi-475-7",
+        "type": "Test",
+        "title": "Observed minus calculated timing",
+        "status": "Reported",
+        "notes": "Historical run. The description records what was recovered, not a fresh replication.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/README.md",
+        "method": "Subtract 2458442.48656 + 8.2617663 × transit number from each BJD TDB and multiply by 24. Group by sector, flag partial event 348.",
+        "output": "Mean shifts about −32.2 h in 87, −34.2 h in 98 and −35.7 h in 107–109. Best constant period still misses by up to 6 h."
+      },
+      {
+        "id": "toi-475-8",
+        "type": "Test",
+        "title": "Recheck exported tables",
+        "status": "Passed",
+        "notes": "Rechecked 29 Dec 2026 · scope limited to this calculation.",
+        "url": "https://github.com/alphapoptart/star-findings/blob/e62d634ca1d156513ffb56ebe1374bd6010fe272/research/check.py",
+        "method": "Run python3 research/check.py from the star-findings checkout at e62d634.",
+        "output": "26 timing residuals agree within 0.01 h. Means for sectors 87, 98 and 107–109 are −32.148, −34.223 and −35.677 h."
+      },
+      {
+        "id": "toi-475-9",
+        "type": "Hypothesis",
+        "title": "The listed linear schedule misses later events. Others reported the drift first.",
+        "status": "Open"
+      },
+      {
+        "id": "toi-475-10",
+        "type": "Hypothesis",
+        "title": "A revised constant period or reduction artifact might account for some residuals.",
+        "status": "Open"
+      },
+      {
+        "id": "toi-475-11",
+        "type": "Finding",
+        "title": "The listed linear schedule misses later events. Others reported the drift first.",
+        "status": "Open",
+        "notes": null,
+        "url": "https://github.com/alphapoptart/star-findings/blob/61acff4221a5623dae877f57649f9a45e339ffbc/toi-475/README.md",
+        "against": "A revised constant period or reduction artifact might account for some residuals."
+      },
+      {
+        "id": "toi-475-12",
+        "type": "Next step",
+        "title": "Check the 2027 forecast with a ±3 h margin and update the timing model.",
+        "status": "Open"
+      }
+    ]
+  }
+]

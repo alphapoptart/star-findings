@@ -4,6 +4,10 @@
 
 This public companion covers the eight notes at [61acff4](https://github.com/alphapoptart/star-findings/tree/61acff4221a5623dae877f57649f9a45e339ffbc). Results are AI-assisted and unreviewed. Survey links locate public archives. The linked tables are derived products, and forecasts are predictions. Follow the individual notes for prior work, methods, credits and limitations.
 
+## [Run Fieldlog locally](app/)
+
+The local React app starts with these eight public studies. Use Node 22.12+ and run `cd research/app`, `npm install`, then `npm run dev`. Open the local URL printed by Vite. Use `npm run build` to compile it. Records stay in this browser on this origin. They are separate from the private hosted notebook. Clearing site storage removes edits. Copy or download important summaries before clearing it.
+
 ## Other investigations
 
 | Topic | Public reference | Question still open |
