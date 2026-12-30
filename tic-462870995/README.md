@@ -21,12 +21,12 @@ Every 2.9155 days a small orange dwarf 217 parsecs away fades by about 3% for 1.
 
 | Telescope | Change in brightness, within 30 minutes of the middle |
 |---|---|
-| TESS, 2020 to 2024 | -3.10 ± 0.05%, 32 dips, each one low |
+| TESS, 2020 to 2024 | -3.10 ± 0.05%, 32 dips, each one low, with the light of neighboring stars removed |
 | ZTF, 2018 to 2025 | green -3.4 ± 0.5% (8 images), red -2.8 ± 0.3% (14) |
 | Gaia DR4, two visits, 2016 and 2017 | -1.7 and -1.4% on the way into the dip, 37 and 39 minutes before the middle. Its usual scatter is 0.15% |
 | NEOWISE, four images, 2017 to 2023 | 3.4 microns -2.1 ± 1.0%, 4.6 microns -5.8 ± 1.4% |
 
-- **Right star.** Two stars about as bright lie 15 to 16 arcseconds away, inside one TESS pixel. ZTF separates them, and they stay flat to within 0.3%.
+- **Right star.** Two stars about as bright lie 15 to 16 arcseconds away, inside one TESS pixel. ZTF separates them, and they stay flat to within 0.3%. TESS can't separate them, so its images were fitted together with the stars that Gaia lists nearby, and the neighbors' light was taken out of the TESS depth above. With that light left in, the dips would look much shallower.
 - **No second dip.** Half an orbit later TESS shows +0.13 ± 0.05% and ZTF -0.2 ± 0.2%.
 
 ## The three stars
