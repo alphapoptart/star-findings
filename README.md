@@ -2,6 +2,8 @@
 
 Eight short notes on stars and planets, made from public Gaia, TESS and Kepler data.
 
+[Fieldlog research index, public sources and reproducible checks](research/README.md)
+
 | Page | In one line |
 |---|---|
 | [TIC 462870995](tic-462870995/README.md) | A candidate giant planet crossing a small orange dwarf every 2.92 days, in a triple star system, with dips to watch from late February 2027. Not weighed yet, and a brown dwarf is the main rival |
