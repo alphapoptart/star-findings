@@ -1,0 +1,9 @@
+telescope,band,bjd_tdb,date,minutes_from_middle,change_percent,error_percent,note
+TESS,TESS (red),2458480.0419,2018-12-27,0,-1.35,0.18,"sector 6, average of 6 30-minute points within 90 minutes of the middle"
+ZTF DR24,green (g),2459137.9194,2020-10-15,+6,-1.2,1.6,one image; the star against 39 comparison stars
+ZTF DR24,green (g),2459137.9199,2020-10-15,+7,-1.5,1.6,one image; the star against 46 comparison stars
+TESS,TESS (red),2459209.0366,2020-12-25,0,-1.27,0.21,"sector 33, average of 18 10-minute points within 90 minutes of the middle"
+TESS,TESS (red),2459226.8170,2021-01-12,0,-1.57,0.21,"sector 33, average of 18 10-minute points within 90 minutes of the middle"
+TESS,TESS (red),2460667.0262,2024-12-22,0,-1.55,0.30,"sector 87, average of 18 10-minute points within 90 minutes of the middle"
+TESS,TESS (red),2460684.8065,2025-01-09,0,-1.43,0.30,"sector 87, average of 18 10-minute points within 90 minutes of the middle"
+TESS,TESS (red),2461378.2406,2026-12-03,0,-1.37,0.30,"sector 111, average of 18 10-minute points within 90 minutes of the middle"
