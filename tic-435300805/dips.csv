@@ -1,0 +1,19 @@
+telescope,band,bjd_tdb,date,orbit_number,minutes_from_middle,change_percent,error_percent,note
+Gaia DR4,G,2457038.0474,2015-01-15,-30,+13,-2.25,0.42,one visit; the error is the usual scatter of the other visits
+Kepler (K2 Campaign 4),Kepler,2457064.4105,2015-02-10,-29,+0,-1.96,0.22,"average of 4 half-hour readings within 1.15 hours of the middle, several pixel sets and drift models, neighbors' light taken out; pointing jump near the middle"
+Kepler (K2 Campaign 4),Kepler,2457090.7828,2015-03-09,-28,+0,-2.51,0.07,"average of 4 half-hour readings within 1.15 hours of the middle, several pixel sets and drift models, neighbors' light taken out"
+Kepler (K2 Campaign 4),Kepler,2457117.1552,2015-04-04,-27,+0,-2.43,0.12,"average of 4 half-hour readings within 1.15 hours of the middle, several pixel sets and drift models, neighbors' light taken out; pointing jump near the middle"
+ZTF DR24,green (g),2458382.9472,2018-09-21,21,-118,-1.52,1.15,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458382.9881,2018-09-21,21,-59,-3.18,0.78,one image
+ZTF DR24,red (r),2458435.8059,2018-11-13,23,+47,-1.42,0.78,one image
+ZTF DR24,red (r),2459279.6407,2021-03-06,55,-70,-1.83,0.78,one image
+TESS,TESS,2459464.2959,2021-09-06,62,+0,-2.35,0.24,"sector 42, within 1.2 hours of the middle, neighbors' light taken out"
+TESS,TESS,2459490.6682,2021-10-03,63,+0,-2.62,0.19,"sector 43, within 1.2 hours of the middle, neighbors' light taken out"
+TESS,TESS,2459517.0406,2021-10-29,64,+0,-3.05,0.16,"sector 44, within 1.2 hours of the middle, neighbors' light taken out"
+ZTF DR24,red (r),2459859.8271,2022-10-07,77,-78,-1.29,0.78,one image
+ZTF DR24,near infrared (i),2459859.8805,2022-10-07,77,-1,-2.20,0.87,one image
+ZTF DR24,red (r),2459991.7178,2023-02-16,82,-37,-2.10,0.78,one image
+TESS,TESS,2460229.0945,2023-10-11,91,+0,-2.53,0.41,"sector 70, within 1.2 hours of the middle, neighbors' light taken out"
+TESS,TESS,2460255.4669,2023-11-06,92,+0,-2.29,0.29,"sector 71, within 1.2 hours of the middle, neighbors' light taken out"
+ZTF DR24,red (r),2460861.9716,2025-07-05,115,-86,-2.52,0.78,one image
+ZTF DR24,red (r),2460861.9755,2025-07-05,115,-80,-2.12,0.78,one image
