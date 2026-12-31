@@ -1,0 +1,148 @@
+series,hours_from_middle,change_percent,error_percent,readings_averaged
+TESS all,-5.077,0.06,0.09,10
+TESS all,-4.579,-0.20,0.08,11
+TESS all,-4.086,-0.06,0.08,11
+TESS all,-3.586,0.08,0.08,11
+TESS all,-3.094,0.08,0.08,12
+TESS all,-2.594,0.02,0.08,12
+TESS all,-2.094,0.06,0.08,12
+TESS all,-1.594,-0.15,0.08,12
+TESS all,-1.094,-0.32,0.08,12
+TESS all,-0.594,-0.95,0.08,12
+TESS all,-0.094,-1.07,0.08,12
+TESS all,0.406,-0.98,0.08,12
+TESS all,0.906,-0.58,0.08,12
+TESS all,1.407,-0.03,0.08,12
+TESS all,1.906,-0.09,0.08,12
+TESS all,2.406,-0.10,0.08,12
+TESS all,2.907,-0.03,0.08,12
+TESS all,3.407,0.10,0.08,12
+TESS all,3.906,-0.05,0.08,12
+TESS all,4.407,-0.08,0.08,12
+TESS all,4.907,-0.04,0.08,12
+TESS even numbered,-5.066,0.06,0.11,5
+TESS even numbered,-4.571,-0.22,0.10,6
+TESS even numbered,-4.082,0.02,0.10,6
+TESS even numbered,-3.582,0.09,0.10,6
+TESS even numbered,-3.094,0.06,0.10,7
+TESS even numbered,-2.594,0.01,0.10,7
+TESS even numbered,-2.094,0.02,0.10,7
+TESS even numbered,-1.594,-0.20,0.10,7
+TESS even numbered,-1.094,-0.34,0.10,7
+TESS even numbered,-0.594,-0.96,0.10,7
+TESS even numbered,-0.094,-1.07,0.10,7
+TESS even numbered,0.406,-1.10,0.10,7
+TESS even numbered,0.906,-0.59,0.10,7
+TESS even numbered,1.406,-0.03,0.10,7
+TESS even numbered,1.906,-0.07,0.10,7
+TESS even numbered,2.406,-0.14,0.10,7
+TESS even numbered,2.906,-0.09,0.10,7
+TESS even numbered,3.406,0.28,0.10,7
+TESS even numbered,3.906,-0.07,0.10,7
+TESS even numbered,4.406,-0.07,0.10,7
+TESS even numbered,4.906,-0.01,0.10,7
+TESS odd numbered,-5.093,0.06,0.13,5
+TESS odd numbered,-4.593,-0.16,0.13,5
+TESS odd numbered,-4.093,-0.19,0.13,5
+TESS odd numbered,-3.593,0.07,0.13,5
+TESS odd numbered,-3.093,0.12,0.13,5
+TESS odd numbered,-2.593,0.03,0.13,5
+TESS odd numbered,-2.093,0.12,0.13,5
+TESS odd numbered,-1.593,-0.05,0.13,5
+TESS odd numbered,-1.093,-0.29,0.13,5
+TESS odd numbered,-0.593,-0.94,0.13,5
+TESS odd numbered,-0.093,-1.06,0.13,5
+TESS odd numbered,0.407,-0.76,0.13,5
+TESS odd numbered,0.907,-0.57,0.13,5
+TESS odd numbered,1.407,-0.03,0.13,5
+TESS odd numbered,1.907,-0.12,0.13,5
+TESS odd numbered,2.407,-0.02,0.13,5
+TESS odd numbered,2.907,0.09,0.13,5
+TESS odd numbered,3.407,-0.20,0.13,5
+TESS odd numbered,3.907,-0.01,0.13,5
+TESS odd numbered,4.407,-0.09,0.13,5
+TESS odd numbered,4.907,-0.10,0.13,5
+TESS sector 23,-5.121,0.18,0.16,3
+TESS sector 23,-4.620,-0.16,0.16,3
+TESS sector 23,-4.121,-0.24,0.16,3
+TESS sector 23,-3.621,0.03,0.16,3
+TESS sector 23,-3.140,0.09,0.14,4
+TESS sector 23,-2.640,-0.04,0.14,4
+TESS sector 23,-2.140,-0.03,0.14,4
+TESS sector 23,-1.640,-0.10,0.14,4
+TESS sector 23,-1.140,-0.33,0.14,4
+TESS sector 23,-0.640,-0.89,0.14,4
+TESS sector 23,-0.140,-1.22,0.14,4
+TESS sector 23,0.360,-0.91,0.14,4
+TESS sector 23,0.860,-0.37,0.14,4
+TESS sector 23,1.360,-0.10,0.14,4
+TESS sector 23,1.860,-0.07,0.14,4
+TESS sector 23,2.360,-0.24,0.14,4
+TESS sector 23,2.860,-0.05,0.14,4
+TESS sector 23,3.360,0.19,0.14,4
+TESS sector 23,3.860,-0.08,0.14,4
+TESS sector 23,4.360,0.06,0.14,4
+TESS sector 23,4.860,0.00,0.14,4
+TESS sector 46,-5.075,0.08,0.15,3
+TESS sector 46,-4.582,-0.24,0.13,4
+TESS sector 46,-4.100,-0.11,0.13,4
+TESS sector 46,-3.600,0.17,0.13,4
+TESS sector 46,-3.100,0.03,0.13,4
+TESS sector 46,-2.600,-0.11,0.13,4
+TESS sector 46,-2.100,0.08,0.13,4
+TESS sector 46,-1.600,-0.05,0.13,4
+TESS sector 46,-1.100,-0.20,0.13,4
+TESS sector 46,-0.600,-0.98,0.13,4
+TESS sector 46,-0.100,-1.02,0.13,4
+TESS sector 46,0.401,-0.89,0.13,4
+TESS sector 46,0.901,-0.86,0.13,4
+TESS sector 46,1.401,-0.02,0.13,4
+TESS sector 46,1.901,-0.12,0.13,4
+TESS sector 46,2.401,-0.04,0.13,4
+TESS sector 46,2.901,0.18,0.13,4
+TESS sector 46,3.401,-0.04,0.13,4
+TESS sector 46,3.901,0.06,0.13,4
+TESS sector 46,4.401,-0.31,0.13,4
+TESS sector 46,4.901,-0.13,0.13,4
+TESS sector 50,-4.841,-0.00,0.22,2
+TESS sector 50,-4.341,-0.26,0.22,2
+TESS sector 50,-3.841,-0.13,0.22,2
+TESS sector 50,-3.341,0.08,0.22,2
+TESS sector 50,-2.841,0.09,0.22,2
+TESS sector 50,-2.341,0.34,0.22,2
+TESS sector 50,-1.841,0.08,0.22,2
+TESS sector 50,-1.341,-0.47,0.22,2
+TESS sector 50,-0.841,-0.78,0.22,2
+TESS sector 50,-0.341,-0.88,0.22,2
+TESS sector 50,0.159,-1.10,0.22,2
+TESS sector 50,0.659,-1.12,0.22,2
+TESS sector 50,1.159,-0.01,0.22,2
+TESS sector 50,1.659,0.06,0.22,2
+TESS sector 50,2.159,-0.09,0.22,2
+TESS sector 50,2.659,-0.14,0.22,2
+TESS sector 50,3.159,-0.14,0.22,2
+TESS sector 50,3.659,-0.07,0.22,2
+TESS sector 50,4.159,0.00,0.22,2
+TESS sector 50,4.659,0.14,0.22,2
+TESS sector 50,5.159,0.12,0.22,2
+TESS sector 91,-5.177,-0.08,0.18,2
+TESS sector 91,-4.677,-0.13,0.18,2
+TESS sector 91,-4.177,0.30,0.18,2
+TESS sector 91,-3.677,0.00,0.18,2
+TESS sector 91,-3.177,0.17,0.18,2
+TESS sector 91,-2.677,0.10,0.18,2
+TESS sector 91,-2.177,0.12,0.18,2
+TESS sector 91,-1.677,-0.16,0.18,2
+TESS sector 91,-1.177,-0.21,0.18,2
+TESS sector 91,-0.677,-1.05,0.18,2
+TESS sector 91,-0.177,-0.92,0.18,2
+TESS sector 91,0.323,-1.11,0.18,2
+TESS sector 91,0.823,-0.78,0.18,2
+TESS sector 91,1.323,-0.01,0.18,2
+TESS sector 91,1.823,-0.06,0.18,2
+TESS sector 91,2.323,0.04,0.18,2
+TESS sector 91,2.823,-0.27,0.18,2
+TESS sector 91,3.323,0.33,0.18,2
+TESS sector 91,3.823,-0.22,0.18,2
+TESS sector 91,4.323,-0.04,0.18,2
+TESS sector 91,4.823,-0.06,0.18,2
