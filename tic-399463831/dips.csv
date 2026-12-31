@@ -1,0 +1,58 @@
+telescope,band,bjd_tdb,date,orbit_number,minutes_from_middle,change_percent,error_percent,note
+Gaia DR4,G,2457283.0003,2015-09-17,-873,-57,-0.15,0.40,"one visit; blue -0.1 and red -0.8 percent; the error includes the usual scatter of the other visits, at the edge of the dip"
+Gaia DR4,G,2457283.1764,2015-09-17,-873,+196,-0.75,0.50,"one visit; blue +0.7 and red -0.2 percent; the error includes the usual scatter of the other visits, outside the dip"
+Gaia DR4,G,2457297.2536,2015-10-01,-868,-45,-1.95,0.38,one visit; blue -0.7 and red +2.2 percent; the error includes the usual scatter of the other visits
+Gaia DR4,G,2457297.4298,2015-10-01,-868,+209,-0.92,0.37,"one visit; blue -1.8 and red -0.8 percent; the error includes the usual scatter of the other visits, outside the dip"
+Gaia DR4,G,2457473.9839,2016-03-26,-806,+95,-0.42,0.38,"one visit; blue -0.2 and red +0.3 percent; the error includes the usual scatter of the other visits, outside the dip"
+Gaia DR4,G,2458032.3208,2017-10-05,-610,+18,-3.97,1.55,one visit; blue -3.4 and red +2.7 percent; the error includes the usual scatter of the other visits
+Gaia DR4,G,2458032.3947,2017-10-05,-610,+125,-0.13,0.37,"one visit; blue +1.1 and red -0.1 percent; the error includes the usual scatter of the other visits, outside the dip"
+ZTF DR24,red (r),2458285.9060,2018-06-16,-521,+62,-1.89,0.97,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458342.8340,2018-08-12,-501,-11,-0.51,0.97,one image
+ZTF DR24,red (r),2458838.5654,2019-12-21,-327,+15,-0.67,0.97,one image
+ZTF DR24,red (r),2458980.9891,2020-05-11,-277,-18,-2.24,0.97,one image
+ZTF DR24,green (g),2459137.6694,2020-10-15,-222,-34,-2.32,1.19,one image
+ZTF DR24,red (r),2459137.6838,2020-10-15,-222,-13,-2.77,0.97,one image
+ZTF DR24,red (r),2459157.6076,2020-11-04,-215,-40,-1.81,0.97,one image
+ZTF DR24,green (g),2459157.6756,2020-11-04,-215,+58,-0.92,1.19,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459177.5694,2020-11-24,-208,-12,-1.96,0.97,one image
+ZTF DR24,green (g),2459177.6123,2020-11-24,-208,+50,-1.39,1.19,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459283.0228,2021-03-09,-171,+50,0.43,0.97,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459283.0253,2021-03-09,-171,+54,0.20,0.97,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459283.0278,2021-03-09,-171,+57,1.95,0.97,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459283.0302,2021-03-09,-171,+61,-0.23,0.97,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459359.9253,2021-05-25,-144,+23,-2.28,0.97,one image
+ZTF DR24,green (g),2459678.9907,2022-04-09,-32,+2,-3.87,1.19,one image
+ZTF DR24,red (r),2459718.9135,2022-05-19,-18,+57,-1.78,0.97,"one image, near the edge of the dip"
+ZTF DR24,green (g),2459735.9477,2022-06-05,-12,-29,-1.12,1.19,one image
+TESS,TESS (red),2459770.1550,2022-07-09,0,+0,-1.68,0.40,"sector 54, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.3 to -2.2"
+TESS,TESS (red),2459773.0039,2022-07-12,1,+0,-2.11,0.37,"sector 54, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.9 to -2.4"
+TESS,TESS (red),2459775.8528,2022-07-15,2,+0,-3.12,0.81,"sector 54, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.4 to -3.9, very bright changing sky, NOT USED"
+TESS,TESS (red),2459781.5507,2022-07-21,4,+0,-2.55,0.41,"sector 54, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.1 to -2.9"
+TESS,TESS (red),2459784.3996,2022-07-23,5,+0,-1.65,0.35,"sector 54, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.4 to -1.9"
+TESS,TESS (red),2459787.2485,2022-07-26,6,+0,-1.24,0.29,"sector 54, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -0.9 to -1.4"
+TESS,TESS (red),2459790.0975,2022-07-29,7,+0,-1.82,0.53,"sector 54, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.5 to -2.4"
+TESS,TESS (red),2459795.7953,2022-08-04,9,+0,-1.38,0.55,"sector 54, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -0.7 to -2.0"
+ZTF DR24,green (g),2459795.8189,2022-08-04,9,+34,-2.04,1.19,one image
+ZTF DR24,green (g),2459815.7516,2022-08-24,16,+20,-1.82,1.19,one image
+ZTF DR24,red (r),2460114.8738,2023-06-19,121,-2,-1.57,0.97,one image
+ZTF DR24,green (g),2460171.8449,2023-08-15,141,-13,-2.57,1.19,one image
+ZTF DR24,green (g),2460191.7990,2023-09-04,148,+4,-3.61,1.19,one image
+ZTF DR24,green (g),2460211.7301,2023-09-24,155,-13,-2.82,1.19,one image
+ZTF DR24,red (r),2460231.6628,2023-10-14,162,-27,-1.66,0.97,one image
+ZTF DR24,green (g),2460231.6762,2023-10-14,162,-8,-3.46,1.19,one image
+ZTF DR24,red (r),2460433.9435,2024-05-03,233,-17,-1.53,0.97,one image
+ZTF DR24,green (g),2460433.9692,2024-05-03,233,+20,-3.72,1.19,one image
+ZTF DR24,red (r),2460490.9028,2024-06-29,253,-45,-0.66,0.97,"one image, near the edge of the dip"
+TESS,TESS (red),2460508.0276,2024-07-16,259,+0,-1.90,0.28,"sector 81, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.7 to -2.1"
+ZTF DR24,red (r),2460510.8438,2024-07-19,260,-47,-2.80,0.97,"one image, near the edge of the dip"
+TESS,TESS (red),2460510.8765,2024-07-19,260,+0,-2.21,0.22,"sector 81, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.1 to -2.3"
+TESS,TESS (red),2460513.7254,2024-07-22,261,+0,-2.53,0.37,"sector 81, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.3 to -2.8"
+TESS,TESS (red),2460516.5744,2024-07-25,262,+0,-5.16,1.55,"sector 81, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -3.0 to -6.8, very bright changing sky, NOT USED"
+TESS,TESS (red),2460522.2722,2024-07-30,264,+0,-2.20,0.27,"sector 81, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.1 to -2.3"
+TESS,TESS (red),2460525.1212,2024-08-02,265,+0,-2.27,0.29,"sector 81, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -2.2 to -2.4"
+TESS,TESS (red),2460527.9701,2024-08-05,266,+0,-1.69,0.26,"sector 81, average of 8 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.6 to -1.8"
+ZTF DR24,green (g),2460530.8033,2024-08-08,267,-23,-1.62,1.19,one image
+TESS,TESS (red),2460530.8190,2024-08-08,267,+0,-2.01,0.32,"sector 81, average of 7 ten-minute readings within 37 minutes of the middle, 27 ways of cleaning from -1.9 to -2.1"
+ZTF DR24,green (g),2460647.6082,2024-12-03,308,-24,-2.24,1.19,one image
+ZTF DR24,green (g),2460772.9510,2025-04-07,352,-39,0.51,1.19,one image
+ZTF DR24,red (r),2460869.8278,2025-07-13,386,-20,-2.18,0.97,one image
