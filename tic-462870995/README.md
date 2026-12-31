@@ -88,6 +88,8 @@ Both limits use the same Gaia visits, so they aren't independent. The averaged s
 
 No public report was found on December 28, 2026, in ExoFOP, NASA's list of TESS candidates, the variable star index (VSX), Gaia DR4's eclipse, transit, orbit and mass tables, Zenodo's descriptions, arXiv or GitHub.
 
+An automatic search listed these dips earlier, under the number of a star 15 arcseconds away: TIC 462870985, 2.9127 days, in the Planodia project's unchecked results for TESS sector 53 (Zenodo 23681058, October 27, 2026). It does not call them a planet and does not name this star. This credit was added on December 30, 2026.
+
 The paper database (SciX, full text) and Fabian Juenemann's list of stars that change suddenly in Gaia DR4 (Zenodo 25637048, version 2.1.0) were searched on December 28, 2026, and neither has a report of this star.
 
 **SIMBAD and VizieR, two large star databases, were offline on December 28, 2026, so this star has not been checked there.** Also not searched: LAMOST and ATLAS.
