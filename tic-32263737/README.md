@@ -1,6 +1,6 @@
 # TIC 32263737: a candidate dark companion, either a planet or a brown dwarf
 
-Every 7.1281 days a small red dwarf 73 parsecs away fades by about a tenth, for about 1.4 hours. Something dark seems to cross it: a planet or a brown dwarf. The data so far lean towards a planet, but nobody has weighed it.
+Every 7.1281 days a small red dwarf 73 parsecs away fades by about a tenth, for about 1.4 hours. Something dark seems to cross it: a planet or a brown dwarf. The data so far lean towards a planet, but nobody has weighed it. My rough odds, a judgment and not a calculation: planet about 60%, brown dwarf or very small star about 33%, two equal small stars 1% or less, and anything else, including a false match, about 6%.
 
 | | |
 |---|---|
@@ -27,6 +27,7 @@ The depth is about the same from green to infrared, as a dark body would give. T
 
 - **Width: thin data.** A body that crosses fully is about 0.5 Jupiters wide. A Jupiter-sized body that only clips the edge also fits. The lean towards the small one rests mostly on a few NEOWISE and ZTF images. With either survey left out, about half of the fits are wider than 0.75 Jupiters. NASA's planet list, checked on December 28, 2026, held only two transiting planets wider than about 3 Earths at stars below 0.22 Suns, both about 0.85 Jupiters wide. So a half-Jupiter here needs stronger proof.
 - **Mass: a weak hint.** Gaia's position readings show no 7.1-day wobble. A body of 70 Jupiter masses fits them about a fifth as well as no wobble. They say little about a light brown dwarf. The smallest kind of star fits worse still, but isn't ruled out.
+- **Two small stars instead? Unlikely.** Two equal small stars that clip each other every 14.256 days would also dim the light every 7.128 days, and the shape of the dips fits them almost as well (χ² 25 against 21, lower is better). The star's color says otherwise. Each of the two would give only half the light, and stars that faint are nearly always redder. Of 467 Gaia stars within 0.1 magnitude of that faintness, 1 has this star's color to within 0.012 magnitude. Of 833 stars about as bright as this one, 340 do. The dips are also evenly spaced to within about 10 minutes. Two stars would do that only on a nearly round orbit, and most known pairs with periods like this are not on one. This test was added on December 29, 2026.
 - **Both kinds are known** at small red dwarfs: TOI-6894 b is a giant planet (arXiv:2506.07931), TOI-6508 b a brown dwarf (arXiv:2502.19940).
 
 **Weak points**
@@ -36,7 +37,7 @@ The depth is about the same from green to infrared, as a dark body would give. T
 - **Chance.** Gaia and TESS alone would agree this well by luck in about 3 of 100 such searches. ZTF, SkyMapper and NEOWISE were not used to find the period, and they show the dip at the predicted times.
 - **Typed positions.** Gaia's position readings were typed over from a public viewer of ESA's archive and not compared with ESA's own file. A new fit of them returns Gaia's published distance and motion.
 - **Hidden pair.** A faint eclipsing pair hidden beside the star was simulated two ways. With strict tests at most 1 in 1,000 made-up systems fit, with looser ones at most 1 in 100. No sharper image was found to check for one.
-- **Earlier reports.** The paper database (SciX), ExoFOP, VSX, GitHub and the descriptions of Zenodo records showed none on December 28, 2026, and the star isn't in Fabian Juenemann's list of 46,337 dimming stars (Zenodo 25637048, version 2.1.0). SIMBAD and VizieR were offline and could not be searched.
+- **Earlier reports.** The paper database (SciX), ExoFOP, VSX, GitHub and the descriptions of Zenodo records showed none on December 28, 2026, and the star isn't in Fabian Juenemann's list of 46,337 dimming stars (Zenodo 25637048, version 2.1.0). SIMBAD and VizieR were offline and could not be searched. Checked again on December 29, 2026: no report found in the places that could be searched, and those two were still offline. The partner star is in two automatic lists on GitHub, with periods of 14.03 and 1.04 days (eumemic/exoplanets) and 7.15 days (Rishi943/tessa). The last is close to this one, but its dip falls 2.6 days after this star's dip in the same month of TESS data, so it is not the same signal. EMONT, a list of 100,000 eclipsing stars (Zenodo 24886983), was read on December 30, 2026, and the star isn't in it.
 - **No astronomer has checked this.**
 
 **Already public.** The star's brighter partner, TIC 32263735, sits 31.6 arcseconds away. The two are listed as a wide pair in github.com/derek/transit-trials, and Gaia DR4 lists a 112.6-day orbit for the partner. Others paired Gaia's brightness readings with TESS before: Panahi and colleagues (arXiv:2205.10197), Binnenfeld and colleagues (arXiv:2612.03385).
@@ -50,7 +51,7 @@ The depth is about the same from green to infrared, as a dark body would give. T
 | April 7, 10:58 | Texas, Arizona, Hawaii |
 | May 20, 05:23 | Florida, Texas, Arizona, Chile |
 
-A clean dip would show a flat bottom for a small body or a pointed one for a body at the edge. Speeds good to 1 to 2 km/s would show a heavy brown dwarf: 70 Jupiter masses swing the star by about 21 km/s each way. A clear run from an hour before to an hour after, with no dip, would rule this out.
+A clean dip would show a flat bottom for a small body or a pointed one for a body at the edge. Speeds good to 1 to 2 km/s would show a heavy brown dwarf: 70 Jupiter masses swing the star by about 21 km/s each way. Two equal stars would show two sets of lines, each moving by up to 26 km/s each way. A clear run from an hour before to an hour after, with no dip, would rule this out.
 
 **How this was made.** This research was performed using AI tools. It has not been peer reviewed. If you observe a dip or see a mistake, please open an issue.
 
