@@ -1,0 +1,30 @@
+telescope,band,bjd_tdb,date,orbit_number,minutes_from_middle,change_percent,error_percent,note
+Gaia DR4,G,2457372.4407,2015-12-15,-343,-90,0.14,0.34,"one visit; blue 0.4 and red 0.4 percent; the error includes the usual scatter of the other visits, at the very start of the dip"
+ZTF DR24,red (r),2458246.9568,2018-05-08,-235,-65,-1.84,1.08,"one image, near the edge of the dip"
+ZTF DR24,green (g),2458246.9676,2018-05-08,-235,-49,-1.43,1.37,one image
+ZTF DR24,green (g),2458457.5906,2018-12-05,-209,+88,0.42,1.36,"one image, near the edge of the dip"
+ZTF DR24,green (g),2458457.5915,2018-12-05,-209,+90,2.99,1.35,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458465.5672,2018-12-13,-208,-85,-1.40,1.08,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458465.5721,2018-12-13,-208,-78,-1.53,1.08,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458465.5771,2018-12-13,-208,-71,-2.61,1.08,"one image, near the edge of the dip"
+ZTF DR24,red (r),2458465.5820,2018-12-13,-208,-64,-2.74,1.08,"one image, near the edge of the dip"
+Gaia DR4,G,2458773.2799,2019-10-16,-170,-58,-3.67,0.35,one visit; blue -3.3 and red -3.9 percent; the error includes the usual scatter of the other visits
+ZTF DR24,red (r),2459064.8313,2020-08-03,-134,+16,-4.73,1.09,one image
+ZTF DR24,green (g),2459137.6708,2020-10-15,-125,-34,-2.54,1.38,one image
+ZTF DR24,red (r),2459137.6774,2020-10-15,-125,-25,-4.69,1.09,one image
+ZTF DR24,near infrared (i),2459469.7253,2021-09-12,-84,+65,-3.83,1.08,"one image, near the edge of the dip"
+ZTF DR24,red (r),2459477.7203,2021-09-20,-83,-82,0.23,1.08,"one image, near the edge of the dip"
+TESS,TESS (red),2459785.4714,2022-07-24,-45,+0,-3.32,0.43,"sector 54, average of 4 half-hour readings within 1 hour of the middle, 27 ways of cleaning from -3.1 to -3.6, steady sky"
+ZTF DR24,red (r),2459809.7873,2022-08-18,-42,+35,-3.28,1.08,one image
+ZTF DR24,green (g),2460214.6564,2023-09-27,8,+47,-4.55,1.39,one image
+ZTF DR24,green (g),2460222.7091,2023-10-05,9,-17,-5.33,1.39,one image
+ZTF DR24,near infrared (i),2460409.0129,2024-04-08,32,+81,0.87,1.08,"one image, near the edge of the dip"
+ZTF DR24,red (r),2460489.8886,2024-06-28,42,-58,-2.59,1.08,one image
+ZTF DR24,green (g),2460489.9355,2024-06-28,42,+10,-5.57,1.39,one image
+TESS,TESS (red),2460514.2202,2024-07-22,45,+0,-3.29,0.75,"sector 81, average of 4 half-hour readings within 1 hour of the middle, 27 ways of cleaning from -2.2 to -4.4, sky changing fast, NOT TRUSTED"
+TESS,TESS (red),2460522.3174,2024-07-30,46,+0,-3.65,0.40,"sector 81, average of 4 half-hour readings within 1 hour of the middle, 27 ways of cleaning from -3.4 to -3.9, steady sky"
+TESS,TESS (red),2460530.4146,2024-08-07,47,+0,-3.52,0.49,"sector 81, average of 4 half-hour readings within 1 hour of the middle, 27 ways of cleaning from -3.4 to -3.7, sky changing"
+ZTF DR24,green (g),2460635.6198,2024-11-21,60,-84,0.10,1.37,"one image, near the edge of the dip"
+ZTF DR24,red (r),2460635.6617,2024-11-21,60,-24,-2.03,1.08,one image
+ZTF DR24,green (g),2460821.8875,2025-05-26,83,-38,-1.38,1.37,one image
+ZTF DR24,red (r),2460894.7896,2025-08-07,92,+1,-4.86,1.09,one image
