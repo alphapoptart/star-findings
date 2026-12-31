@@ -1,0 +1,73 @@
+telescope,band,bjd_tdb,date,minutes_from_middle,change_percent,error_percent,note
+Gaia DR4,G,2457003.6770,2014-12-12,-57,-1.2,0.3,one visit
+Gaia DR4,BP (blue),2457003.6770,2014-12-12,-57,-0.8,0.6,one visit
+Gaia DR4,RP (red),2457003.6770,2014-12-12,-57,-1.1,0.4,one visit
+NEOWISE,3.4 micron,2457293.4024,2015-09-27,+14,-2.6,2.3,
+NEOWISE,4.6 micron,2457293.4024,2015-09-27,+14,-3.9,4.2,
+NEOWISE,3.4 micron,2457481.1968,2016-04-02,-11,3.8,2.3,
+NEOWISE,4.6 micron,2457481.1968,2016-04-02,-11,2.8,4.2,
+NEOWISE,3.4 micron,2457481.1969,2016-04-02,-11,-7.0,2.3,
+NEOWISE,4.6 micron,2457481.1969,2016-04-02,-11,-3.3,4.2,
+Gaia DR4,G,2457767.7077,2017-01-14,+14,-2.3,0.2,one visit
+Gaia DR4,BP (blue),2457767.7077,2017-01-14,+14,-3.0,0.7,one visit
+Gaia DR4,RP (red),2457767.7077,2017-01-14,+14,3.3,0.4,one visit
+Gaia DR4,G,2457993.6990,2017-08-28,-14,-2.9,0.2,one visit
+Gaia DR4,BP (blue),2457993.6990,2017-08-28,-14,-3.0,0.6,one visit
+Gaia DR4,RP (red),2457993.6990,2017-08-28,-14,-2.1,0.4,one visit
+ZTF DR24,green (g),2458206.9932,2018-03-29,+9,-5.0,1.3,one image
+NEOWISE,3.4 micron,2458210.1802,2018-04-01,+14,1.4,2.3,
+NEOWISE,4.6 micron,2458210.1802,2018-04-01,+14,-4.7,4.2,
+Gaia DR4,G,2458353.4139,2018-08-22,-4,-3.2,0.3,one visit
+Gaia DR4,BP (blue),2458353.4139,2018-08-22,-4,-6.2,0.6,one visit
+Gaia DR4,RP (red),2458353.4139,2018-08-22,-4,-2.7,0.4,one visit
+ZTF DR24,red (r),2458706.7777,2019-08-11,+28,-3.0,0.7,average of 3 images
+ZTF DR24,red (r),2458741.7768,2019-09-15,+4,-2.4,0.5,average of 5 images
+ZTF DR24,green (g),2458757.6640,2019-10-01,-38,-4.1,1.3,one image
+ZTF DR24,green (g),2458773.6114,2019-10-17,+7,-4.3,1.3,one image
+TESS,TESS,2459012.3506,2020-06-11,+0,-2.7,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459015.5339,2020-06-15,+0,-2.4,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459018.7171,2020-06-18,+0,-1.8,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459021.9004,2020-06-21,+0,-2.4,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459025.0837,2020-06-24,+0,-2.5,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459028.2669,2020-06-27,+0,-2.0,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459031.4502,2020-06-30,+0,-2.6,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+TESS,TESS,2459034.6334,2020-07-04,+0,-2.0,0.4,"sector 26, average of 3 30-minute points within 45 minutes of the middle"
+NEOWISE,3.4 micron,2459104.6910,2020-09-12,+37,-3.4,2.3,
+NEOWISE,4.6 micron,2459104.6910,2020-09-12,+37,-10.2,4.2,
+ZTF DR24,red (r),2459123.7571,2020-10-01,-11,-1.7,1.2,one image
+ZTF DR24,red (r),2459267.0326,2021-02-21,+31,-0.6,1.2,one image
+NEOWISE,3.4 micron,2459305.2401,2021-03-31,+43,-1.1,2.3,
+NEOWISE,4.6 micron,2459305.2401,2021-03-31,+43,-6.4,4.2,
+ZTF DR24,green (g),2459368.8674,2021-06-03,-11,-2.9,1.3,one image
+TESS,TESS,2459394.3413,2021-06-28,+0,-2.8,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459397.5246,2021-07-02,+0,-2.9,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459400.7078,2021-07-05,+0,-2.5,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+ZTF DR24,green (g),2459403.8668,2021-07-08,-35,-2.9,1.3,one image
+TESS,TESS,2459403.8911,2021-07-08,+0,-2.4,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459407.0743,2021-07-11,+0,-3.0,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459410.2576,2021-07-14,+0,-2.3,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459413.4408,2021-07-17,+0,-1.9,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459416.6241,2021-07-21,+0,-1.7,0.2,"sector 40, average of 9 ten-minute points within 45 minutes of the middle"
+ZTF DR24,red (r),2459419.8082,2021-07-24,+1,-2.3,1.2,one image
+ZTF DR24,green (g),2459470.7282,2021-09-13,-16,-3.2,1.3,one image
+ZTF DR24,green (g),2459750.8374,2022-06-20,-41,-1.0,1.3,one image
+ZTF DR24,red (r),2459750.8424,2022-06-20,-34,-1.4,1.2,one image
+TESS,TESS,2459750.8659,2022-06-20,+0,-1.3,0.4,"sector 53, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459754.0492,2022-06-23,+0,-2.3,0.4,"sector 53, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2459766.7822,2022-07-06,+0,-2.2,0.4,"sector 53, average of 9 ten-minute points within 45 minutes of the middle"
+ZTF DR24,red (r),2459903.6409,2022-11-20,-31,-1.0,1.2,one image
+ZTF DR24,red (r),2459980.0529,2023-02-04,-11,-2.5,0.5,average of 5 images
+ZTF DR24,red (r),2460081.9037,2023-05-17,-30,-2.4,1.2,one image
+ZTF DR24,red (r),2460183.7609,2023-08-27,-40,-1.9,1.2,one image
+NEOWISE,3.4 micron,2460403.4393,2024-04-02,+9,-0.8,2.3,
+NEOWISE,4.6 micron,2460403.4393,2024-04-02,+9,-0.6,4.2,
+ZTF DR24,red (r),2460479.8211,2024-06-18,-15,-3.0,1.2,one image
+TESS,TESS,2460483.0147,2024-06-21,+0,-2.4,0.2,"sector 80, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2460492.5644,2024-07-01,+0,-2.3,0.2,"sector 80, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2460495.7477,2024-07-04,+0,-2.6,0.2,"sector 80, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2460498.9310,2024-07-07,+0,-2.5,0.2,"sector 80, average of 9 ten-minute points within 45 minutes of the middle"
+TESS,TESS,2460502.1142,2024-07-10,+0,-2.5,0.2,"sector 80, average of 9 ten-minute points within 45 minutes of the middle"
+ZTF DR24,green (g),2460530.7914,2024-08-08,+40,-2.3,1.3,one image
+ZTF DR24,green (g),2460546.7103,2024-08-24,+44,-3.2,1.3,one image
+ZTF DR24,red (r),2460597.6232,2024-10-14,+16,-4.1,1.2,one image
+ZTF DR24,red (r),2460861.8445,2025-07-05,+32,-2.3,1.2,one image
