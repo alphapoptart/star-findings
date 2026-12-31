@@ -1,0 +1,97 @@
+series,hours_from_middle_or_mass,change_percent_or_fit,error_percent,readings_averaged
+TESS all dips,-2.501,-2.63,1.16,29
+TESS all dips,-2.315,2.06,1.17,26
+TESS all dips,-2.105,-0.36,1.17,30
+TESS all dips,-1.900,0.40,1.09,28
+TESS all dips,-1.697,-3.00,1.26,25
+TESS all dips,-1.501,-1.26,1.16,29
+TESS all dips,-1.315,-0.90,1.18,25
+TESS all dips,-1.104,1.44,1.17,30
+TESS all dips,-0.900,-1.95,1.09,28
+TESS all dips,-0.697,-1.27,1.26,25
+TESS all dips,-0.500,-8.55,1.16,29
+TESS all dips,-0.315,-14.68,1.17,26
+TESS all dips,-0.105,-20.46,1.17,30
+TESS all dips,0.100,-21.89,1.09,28
+TESS all dips,0.303,-14.77,1.26,25
+TESS all dips,0.499,-6.94,1.16,29
+TESS all dips,0.685,-0.42,1.17,26
+TESS all dips,0.895,1.59,1.17,30
+TESS all dips,1.100,0.72,1.09,28
+TESS all dips,1.302,1.44,1.26,25
+TESS all dips,1.498,-1.02,1.21,28
+TESS all dips,1.685,1.71,1.17,26
+TESS all dips,1.896,1.51,1.17,30
+TESS all dips,2.100,1.31,1.09,28
+TESS all dips,2.303,-0.94,1.26,25
+TESS all dips,2.500,-2.02,1.16,29
+TESS dips of group A,-2.508,-1.76,1.61,18
+TESS dips of group A,-2.288,0.02,1.25,22
+TESS dips of group A,-2.008,-0.82,1.61,18
+TESS dips of group A,-1.787,0.27,1.25,22
+TESS dips of group A,-1.508,-1.47,1.61,18
+TESS dips of group A,-1.287,-1.32,1.26,21
+TESS dips of group A,-1.008,-0.21,1.61,18
+TESS dips of group A,-0.788,-2.93,1.25,22
+TESS dips of group A,-0.508,-8.67,1.61,18
+TESS dips of group A,-0.287,-16.46,1.25,22
+TESS dips of group A,-0.008,-23.25,1.61,18
+TESS dips of group A,0.213,-20.11,1.25,22
+TESS dips of group A,0.492,-5.95,1.61,18
+TESS dips of group A,0.712,0.61,1.25,22
+TESS dips of group A,0.992,0.42,1.61,18
+TESS dips of group A,1.213,2.40,1.25,22
+TESS dips of group A,1.487,-0.78,1.75,17
+TESS dips of group A,1.713,2.15,1.25,22
+TESS dips of group A,1.992,1.45,1.61,18
+TESS dips of group A,2.212,1.73,1.25,22
+TESS dips of group A,2.492,-2.41,1.61,18
+TESS dips of group B,-2.493,-2.89,1.62,13
+TESS dips of group B,-2.230,2.16,1.52,16
+TESS dips of group B,-1.993,1.15,1.62,13
+TESS dips of group B,-1.730,-3.86,1.52,16
+TESS dips of group B,-1.493,-0.68,1.62,13
+TESS dips of group B,-1.230,1.25,1.52,16
+TESS dips of group B,-0.993,0.32,1.62,13
+TESS dips of group B,-0.730,-0.19,1.52,16
+TESS dips of group B,-0.493,-7.99,1.62,13
+TESS dips of group B,-0.230,-14.57,1.52,16
+TESS dips of group B,0.007,-22.88,1.62,13
+TESS dips of group B,0.270,-13.35,1.52,16
+TESS dips of group B,0.507,-6.69,1.62,13
+TESS dips of group B,0.770,-1.30,1.52,16
+TESS dips of group B,1.007,0.41,1.62,13
+TESS dips of group B,1.270,0.23,1.52,16
+TESS dips of group B,1.507,-1.06,1.62,13
+TESS dips of group B,1.770,1.33,1.52,16
+TESS dips of group B,2.007,-0.12,1.62,13
+TESS dips of group B,2.270,-1.50,1.52,16
+TESS dips of group B,2.507,-1.26,1.62,13
+"NEOWISE 3.4 microns, single frames",-1.281,-0.37,3.10,1
+"NEOWISE 3.4 microns, single frames",0.296,-20.05,3.10,1
+"NEOWISE 3.4 microns, single frames",1.873,3.09,3.10,1
+"NEOWISE 3.4 microns, single frames",-1.392,3.09,3.10,1
+"NEOWISE 3.4 microns, single frames",0.179,-16.59,3.10,1
+"NEOWISE 3.4 microns, single frames",1.750,-1.46,3.10,1
+"NEOWISE 3.4 microns, single frames",-2.559,2.28,3.10,1
+"NEOWISE 3.4 microns, single frames",0.573,-4.02,3.10,1
+"NEOWISE 3.4 microns, single frames",-1.342,2.71,3.10,1
+"NEOWISE 4.6 microns, single frames",-1.281,-3.35,6.70,1
+"NEOWISE 4.6 microns, single frames",0.296,-12.34,6.70,1
+"NEOWISE 4.6 microns, single frames",1.873,15.66,6.70,1
+"NEOWISE 4.6 microns, single frames",-1.392,-4.50,6.70,1
+"NEOWISE 4.6 microns, single frames",0.179,24.85,6.70,1
+"NEOWISE 4.6 microns, single frames",1.750,1.11,6.70,1
+"NEOWISE 4.6 microns, single frames",-2.559,0.69,6.70,1
+"NEOWISE 4.6 microns, single frames",0.573,-6.63,6.70,1
+"NEOWISE 4.6 microns, single frames",-1.342,-10.38,6.70,1
+"Gaia wobble: fit against a planet, by mass in Jupiters",1,1.000,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",13,0.906,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",20,0.792,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",30,0.595,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",40,0.401,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",50,0.244,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",60,0.137,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",70,0.071,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",80,0.035,,
+"Gaia wobble: fit against a planet, by mass in Jupiters",90,0.016,,
